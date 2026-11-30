@@ -1186,7 +1186,7 @@ The model selects a high-probability next token, appends it to your prompt, and 
 ```
 
 **Conclusion: ChatGPT vs Gemini**
-```
+
 | Feature | ChatGPT | Gemini |
 |---|---|---|
 | Accuracy | Provides detailed and relevant answers. | Provides relevant and concise answers. |
@@ -1194,7 +1194,7 @@ The model selects a high-probability next token, appends it to your prompt, and 
 | Hallucination | May sometimes generate incorrect or misleading information. | May sometimes generate incorrect or misleading information. |
 | Reasoning | Provides detailed, step-by-step explanations. | Provides simple and concise explanations. |
 | Speed | Takes more time to generate lengthy answers. | Often provides shorter answers quickly. |
-```
+
 # Result
 The experiment helps compare the behaviour and performance of four Generative AI tools: ChatGPT, Gemini, Claude and Perplexity.
 By providing identical prompts to all four tools, their responses can be evaluated based on accuracy, creativity, hallucination, reasoning, speed and engineering usefulness.
