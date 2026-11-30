@@ -58,7 +58,8 @@ Step 7: Finalize and Export
 
 
 # Output
-1. Foundational Concepts of Generative AI
+
+**1. Foundational Concepts of Generative AI**
    
 Prompt:
 
@@ -251,7 +252,7 @@ Coding and learning support: A developer asks for a starter script, explains a b
 Customer support and translation: A helpdesk assistant answers routine queries using company policies and translates messages smoothly across languages while keeping tone natural.
 ```
 
-2. Generative AI Architectures
+**2. Generative AI Architectures**
 
 Prompt:
 "What are the different architectures used in Generative AI? Explain how architectures like Transformers work in simple words."
@@ -515,7 +516,7 @@ Here is how a Transformer processes your prompt step by step:
 5. Next-Token Prediction: Finally, the model calculates probability scores for every possible next word and picks the most suitable one—repeating this loop rapidly until the full response is written.
 ```
 
-3. Generative AI Architecture and Its Applications
+**3. Generative AI Architecture and Its Applications**
 
 Prompt:
 "Can you explain the architecture of Generative AI and how it is used in different fields like education, healthcare, business, and entertainment?"
@@ -756,7 +757,7 @@ PART 2: APPLICATIONS ACROSS KEY FIELDS
 - Music and Audio Production: Creators compose background tracks, experiment with melodies, and generate natural voiceovers or dubbing across languages.
 ```
 
-4. Impact of Scaling in LLMs
+**4. Impact of Scaling in LLMs**
 
 Prompt:
 "What happens when we increase the size of Large Language Models? Explain how scaling affects their performance, accuracy, and ability to understand and generate text."
@@ -938,7 +939,7 @@ HOW SCALING AFFECTS TEXT UNDERSTANDING AND GENERATION
 - Smoother adaptation to requested tone, format, summaries, and translations.
 ```
 
-5. LLM and How It Is Built
+**5. LLM and How It Is Built**
 
 Prompt:
 "What is a Large Language Model (LLM)? Explain how an LLM is created, trained, and how it generates answers to our questions in simple terms."
@@ -1183,4 +1184,18 @@ Passing the context through dozens of neural network layers, the model calculate
 
 The model selects a high-probability next token, appends it to your prompt, and repeats the entire prediction cycle again and again—rapidly building the response word by word until it reaches a natural stopping point.
 ```
+
+**Conclusion: ChatGPT vs Gemini**
+```
+| Feature | ChatGPT | Gemini |
+|---|---|---|
+| Accuracy | Provides detailed and relevant answers. | Provides relevant and concise answers. |
+| Creativity | Generates creative content with detailed examples. | Generates creative content with simple examples. |
+| Hallucination | May sometimes generate incorrect or misleading information. | May sometimes generate incorrect or misleading information. |
+| Reasoning | Provides detailed, step-by-step explanations. | Provides simple and concise explanations. |
+| Speed | Takes more time to generate lengthy answers. | Often provides shorter answers quickly. |
+```
 # Result
+The experiment helps compare the behaviour and performance of four Generative AI tools: ChatGPT, Gemini, Claude and Perplexity.
+By providing identical prompts to all four tools, their responses can be evaluated based on accuracy, creativity, hallucination, reasoning, speed and engineering usefulness.
+The experiment demonstrates that different Generative AI tools have different strengths and limitations, and selecting the appropriate tool depends on the requirements of the task.
