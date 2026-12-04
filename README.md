@@ -1195,7 +1195,7 @@ The model selects a high-probability next token, appends it to your prompt, and 
 | Reasoning | Provides detailed, step-by-step explanations. | Provides simple and concise explanations. |
 | Speed | Takes more time to generate lengthy answers. | Often provides shorter answers quickly. |
 
-# Result
+## Result
 The experiment helps compare the behaviour and performance of four Generative AI tools: ChatGPT, Gemini, Claude and Perplexity.
 By providing identical prompts to all four tools, their responses can be evaluated based on accuracy, creativity, hallucination, reasoning, speed and engineering usefulness.
 The experiment demonstrates that different Generative AI tools have different strengths and limitations, and selecting the appropriate tool depends on the requirements of the task.
